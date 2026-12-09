@@ -1,0 +1,27 @@
+--cpu=Cortex-M4.fp.sp
+"robotarm\startup_stm32f401xc.o"
+"robotarm\main.o"
+"robotarm\gpio.o"
+"robotarm\tim.o"
+"robotarm\stm32f4xx_it.o"
+"robotarm\stm32f4xx_hal_msp.o"
+"robotarm\stm32f4xx_hal_tim.o"
+"robotarm\stm32f4xx_hal_tim_ex.o"
+"robotarm\stm32f4xx_hal_rcc.o"
+"robotarm\stm32f4xx_hal_rcc_ex.o"
+"robotarm\stm32f4xx_hal_flash.o"
+"robotarm\stm32f4xx_hal_flash_ex.o"
+"robotarm\stm32f4xx_hal_flash_ramfunc.o"
+"robotarm\stm32f4xx_hal_gpio.o"
+"robotarm\stm32f4xx_hal_dma_ex.o"
+"robotarm\stm32f4xx_hal_dma.o"
+"robotarm\stm32f4xx_hal_pwr.o"
+"robotarm\stm32f4xx_hal_pwr_ex.o"
+"robotarm\stm32f4xx_hal_cortex.o"
+"robotarm\stm32f4xx_hal.o"
+"robotarm\stm32f4xx_hal_exti.o"
+"robotarm\system_stm32f4xx.o"
+--strict --scatter "RobotArm\RobotArm.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "RobotArm.map" -o RobotArm\RobotArm.axf
